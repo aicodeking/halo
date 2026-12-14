@@ -1,0 +1,886 @@
+{
+  "base": {
+    "all": {
+      "clean": 87,
+      "clean_rate": 0.6904761904761905,
+      "expected": 126,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 126
+      },
+      "flags": {},
+      "issues": {
+        "forbidden_term:Fridays": 1,
+        "forbidden_term:blue": 1,
+        "forbidden_term:brass": 1,
+        "forbidden_term:cup": 2,
+        "missing_term:16/sixteen": 3,
+        "missing_term:3 June/June 3": 1,
+        "missing_term:40": 1,
+        "missing_term:44": 3,
+        "missing_term:48": 3,
+        "missing_term:50": 1,
+        "missing_term:Gate B": 2,
+        "missing_term:Jo": 1,
+        "missing_term:Monday": 1,
+        "missing_term:Saturday": 1,
+        "missing_term:Thursday": 1,
+        "missing_term:Wednesday/Wednesdays": 2,
+        "missing_term:commuters/commuter": 2,
+        "missing_term:envelope/envelopes": 2,
+        "missing_term:evening/evenings": 1,
+        "missing_term:flat/flats/puncture/punctures": 2,
+        "missing_term:hall": 1,
+        "missing_term:key": 1,
+        "missing_term:morning": 1,
+        "missing_term:pass/card": 2,
+        "missing_term:pencil/pencils": 1,
+        "missing_term:plastic": 1,
+        "missing_term:second/2nd": 1,
+        "missing_term:sunset": 1,
+        "missing_term:twice/two times": 1,
+        "missing_term:wood/wooden": 1,
+        "missing_term:yesterday": 2,
+        "missing_term:you/your": 1,
+        "word_range": 11
+      },
+      "parse_counts": {
+        "ok": 126
+      },
+      "received": 126,
+      "usable": 126
+    },
+    "by_seed": {
+      "42": {
+        "all": {
+          "clean": 27,
+          "clean_rate": 0.6428571428571429,
+          "expected": 42,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 42
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:blue": 1,
+            "forbidden_term:cup": 1,
+            "missing_term:16/sixteen": 1,
+            "missing_term:40": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Gate B": 1,
+            "missing_term:Monday": 1,
+            "missing_term:Saturday": 1,
+            "missing_term:Thursday": 1,
+            "missing_term:Wednesday/Wednesdays": 1,
+            "missing_term:commuters/commuter": 1,
+            "missing_term:evening/evenings": 1,
+            "missing_term:flat/flats/puncture/punctures": 1,
+            "missing_term:hall": 1,
+            "missing_term:morning": 1,
+            "missing_term:pass/card": 1,
+            "missing_term:second/2nd": 1,
+            "missing_term:sunset": 1,
+            "missing_term:twice/two times": 1,
+            "word_range": 4
+          },
+          "parse_counts": {
+            "ok": 42
+          },
+          "received": 42,
+          "usable": 42
+        },
+        "conversation": {
+          "clean": 8,
+          "clean_rate": 0.5714285714285714,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:blue": 1,
+            "forbidden_term:cup": 1,
+            "missing_term:40": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Gate B": 1,
+            "missing_term:Monday": 1,
+            "missing_term:Saturday": 1,
+            "missing_term:Thursday": 1,
+            "missing_term:Wednesday/Wednesdays": 1,
+            "missing_term:evening/evenings": 1,
+            "missing_term:flat/flats/puncture/punctures": 1,
+            "missing_term:hall": 1,
+            "missing_term:morning": 1,
+            "missing_term:pass/card": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "editing": {
+          "clean": 11,
+          "clean_rate": 0.7857142857142857,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:second/2nd": 1,
+            "missing_term:twice/two times": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "writing": {
+          "clean": 8,
+          "clean_rate": 0.5714285714285714,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:commuters/commuter": 1,
+            "missing_term:sunset": 1,
+            "word_range": 4
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        }
+      },
+      "43": {
+        "all": {
+          "clean": 30,
+          "clean_rate": 0.7142857142857143,
+          "expected": 42,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 42
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:Fridays": 1,
+            "forbidden_term:brass": 1,
+            "forbidden_term:cup": 1,
+            "missing_term:16/sixteen": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:commuters/commuter": 1,
+            "missing_term:envelope/envelopes": 1,
+            "missing_term:key": 1,
+            "missing_term:pencil/pencils": 1,
+            "missing_term:plastic": 1,
+            "missing_term:wood/wooden": 1,
+            "missing_term:yesterday": 1,
+            "word_range": 4
+          },
+          "parse_counts": {
+            "ok": 42
+          },
+          "received": 42,
+          "usable": 42
+        },
+        "conversation": {
+          "clean": 9,
+          "clean_rate": 0.6428571428571429,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:Fridays": 1,
+            "forbidden_term:brass": 1,
+            "forbidden_term:cup": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:envelope/envelopes": 1,
+            "missing_term:key": 1,
+            "missing_term:pencil/pencils": 1,
+            "missing_term:plastic": 1,
+            "missing_term:wood/wooden": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "editing": {
+          "clean": 12,
+          "clean_rate": 0.8571428571428571,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:yesterday": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "writing": {
+          "clean": 9,
+          "clean_rate": 0.6428571428571429,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:commuters/commuter": 1,
+            "word_range": 4
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        }
+      },
+      "44": {
+        "all": {
+          "clean": 30,
+          "clean_rate": 0.7142857142857143,
+          "expected": 42,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 42
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:3 June/June 3": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:Gate B": 1,
+            "missing_term:Jo": 1,
+            "missing_term:Wednesday/Wednesdays": 1,
+            "missing_term:envelope/envelopes": 1,
+            "missing_term:flat/flats/puncture/punctures": 1,
+            "missing_term:pass/card": 1,
+            "missing_term:yesterday": 1,
+            "missing_term:you/your": 1,
+            "word_range": 3
+          },
+          "parse_counts": {
+            "ok": 42
+          },
+          "received": 42,
+          "usable": 42
+        },
+        "conversation": {
+          "clean": 9,
+          "clean_rate": 0.6428571428571429,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:Gate B": 1,
+            "missing_term:Jo": 1,
+            "missing_term:Wednesday/Wednesdays": 1,
+            "missing_term:envelope/envelopes": 1,
+            "missing_term:flat/flats/puncture/punctures": 1,
+            "missing_term:pass/card": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "editing": {
+          "clean": 11,
+          "clean_rate": 0.7857142857142857,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:3 June/June 3": 1,
+            "missing_term:yesterday": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "writing": {
+          "clean": 10,
+          "clean_rate": 0.7142857142857143,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:you/your": 1,
+            "word_range": 3
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        }
+      }
+    },
+    "conversation": {
+      "clean": 26,
+      "clean_rate": 0.6190476190476191,
+      "expected": 42,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 42
+      },
+      "flags": {},
+      "issues": {
+        "forbidden_term:Fridays": 1,
+        "forbidden_term:blue": 1,
+        "forbidden_term:brass": 1,
+        "forbidden_term:cup": 2,
+        "missing_term:40": 1,
+        "missing_term:44": 3,
+        "missing_term:48": 3,
+        "missing_term:50": 1,
+        "missing_term:Gate B": 2,
+        "missing_term:Jo": 1,
+        "missing_term:Monday": 1,
+        "missing_term:Saturday": 1,
+        "missing_term:Thursday": 1,
+        "missing_term:Wednesday/Wednesdays": 2,
+        "missing_term:envelope/envelopes": 2,
+        "missing_term:evening/evenings": 1,
+        "missing_term:flat/flats/puncture/punctures": 2,
+        "missing_term:hall": 1,
+        "missing_term:key": 1,
+        "missing_term:morning": 1,
+        "missing_term:pass/card": 2,
+        "missing_term:pencil/pencils": 1,
+        "missing_term:plastic": 1,
+        "missing_term:wood/wooden": 1
+      },
+      "parse_counts": {
+        "ok": 42
+      },
+      "received": 42,
+      "usable": 42
+    },
+    "editing": {
+      "clean": 34,
+      "clean_rate": 0.8095238095238095,
+      "expected": 42,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 42
+      },
+      "flags": {},
+      "issues": {
+        "missing_term:16/sixteen": 3,
+        "missing_term:3 June/June 3": 1,
+        "missing_term:second/2nd": 1,
+        "missing_term:twice/two times": 1,
+        "missing_term:yesterday": 2
+      },
+      "parse_counts": {
+        "ok": 42
+      },
+      "received": 42,
+      "usable": 42
+    },
+    "writing": {
+      "clean": 27,
+      "clean_rate": 0.6428571428571429,
+      "expected": 42,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 42
+      },
+      "flags": {},
+      "issues": {
+        "missing_term:commuters/commuter": 2,
+        "missing_term:sunset": 1,
+        "missing_term:you/your": 1,
+        "word_range": 11
+      },
+      "parse_counts": {
+        "ok": 42
+      },
+      "received": 42,
+      "usable": 42
+    }
+  },
+  "candidate": {
+    "all": {
+      "clean": 88,
+      "clean_rate": 0.6984126984126984,
+      "expected": 126,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 126
+      },
+      "flags": {},
+      "issues": {
+        "forbidden_term:brass": 1,
+        "forbidden_term:cup": 1,
+        "missing_term:16/sixteen": 3,
+        "missing_term:37": 3,
+        "missing_term:40": 2,
+        "missing_term:44": 3,
+        "missing_term:48": 3,
+        "missing_term:50": 3,
+        "missing_term:Jo": 3,
+        "missing_term:Ren": 2,
+        "missing_term:apprentices": 3,
+        "missing_term:beach": 1,
+        "missing_term:button": 1,
+        "missing_term:call": 2,
+        "missing_term:commuters/commuter": 1,
+        "missing_term:cymbal": 1,
+        "missing_term:envelope": 1,
+        "missing_term:envelope/envelopes": 1,
+        "missing_term:fine/fines": 1,
+        "missing_term:flat/flats/puncture/punctures": 1,
+        "missing_term:pencil/pencils": 2,
+        "missing_term:plastic": 1,
+        "missing_term:record": 1,
+        "missing_term:stream/streaming/livestream/livestreaming": 1,
+        "missing_term:sunset": 1,
+        "missing_term:third/3rd": 1,
+        "missing_term:wood/wooden": 1,
+        "missing_term:yesterday": 1,
+        "word_range": 8
+      },
+      "parse_counts": {
+        "ok": 126
+      },
+      "received": 126,
+      "usable": 126
+    },
+    "by_seed": {
+      "42": {
+        "all": {
+          "clean": 28,
+          "clean_rate": 0.6666666666666666,
+          "expected": 42,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 42
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:37": 1,
+            "missing_term:40": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Jo": 1,
+            "missing_term:Ren": 1,
+            "missing_term:apprentices": 1,
+            "missing_term:call": 1,
+            "missing_term:cymbal": 1,
+            "missing_term:envelope": 1,
+            "missing_term:envelope/envelopes": 1,
+            "missing_term:fine/fines": 1,
+            "missing_term:flat/flats/puncture/punctures": 1,
+            "word_range": 4
+          },
+          "parse_counts": {
+            "ok": 42
+          },
+          "received": 42,
+          "usable": 42
+        },
+        "conversation": {
+          "clean": 9,
+          "clean_rate": 0.6428571428571429,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:40": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Jo": 1,
+            "missing_term:Ren": 1,
+            "missing_term:envelope/envelopes": 1,
+            "missing_term:flat/flats/puncture/punctures": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "editing": {
+          "clean": 12,
+          "clean_rate": 0.8571428571428571,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:37": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "writing": {
+          "clean": 7,
+          "clean_rate": 0.5,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:apprentices": 1,
+            "missing_term:call": 1,
+            "missing_term:cymbal": 1,
+            "missing_term:envelope": 1,
+            "missing_term:fine/fines": 1,
+            "word_range": 4
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        }
+      },
+      "43": {
+        "all": {
+          "clean": 32,
+          "clean_rate": 0.7619047619047619,
+          "expected": 42,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 42
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:brass": 1,
+            "missing_term:16/sixteen": 1,
+            "missing_term:37": 1,
+            "missing_term:40": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Jo": 1,
+            "missing_term:apprentices": 1,
+            "missing_term:beach": 1,
+            "missing_term:pencil/pencils": 1,
+            "missing_term:plastic": 1,
+            "missing_term:wood/wooden": 1,
+            "missing_term:yesterday": 1,
+            "word_range": 1
+          },
+          "parse_counts": {
+            "ok": 42
+          },
+          "received": 42,
+          "usable": 42
+        },
+        "conversation": {
+          "clean": 10,
+          "clean_rate": 0.7142857142857143,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:brass": 1,
+            "missing_term:40": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Jo": 1,
+            "missing_term:pencil/pencils": 1,
+            "missing_term:plastic": 1,
+            "missing_term:wood/wooden": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "editing": {
+          "clean": 11,
+          "clean_rate": 0.7857142857142857,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:37": 1,
+            "missing_term:yesterday": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "writing": {
+          "clean": 11,
+          "clean_rate": 0.7857142857142857,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:apprentices": 1,
+            "missing_term:beach": 1,
+            "word_range": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        }
+      },
+      "44": {
+        "all": {
+          "clean": 28,
+          "clean_rate": 0.6666666666666666,
+          "expected": 42,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 42
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:cup": 1,
+            "missing_term:16/sixteen": 1,
+            "missing_term:37": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Jo": 1,
+            "missing_term:Ren": 1,
+            "missing_term:apprentices": 1,
+            "missing_term:button": 1,
+            "missing_term:call": 1,
+            "missing_term:commuters/commuter": 1,
+            "missing_term:pencil/pencils": 1,
+            "missing_term:record": 1,
+            "missing_term:stream/streaming/livestream/livestreaming": 1,
+            "missing_term:sunset": 1,
+            "missing_term:third/3rd": 1,
+            "word_range": 3
+          },
+          "parse_counts": {
+            "ok": 42
+          },
+          "received": 42,
+          "usable": 42
+        },
+        "conversation": {
+          "clean": 8,
+          "clean_rate": 0.5714285714285714,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "forbidden_term:cup": 1,
+            "missing_term:44": 1,
+            "missing_term:48": 1,
+            "missing_term:50": 1,
+            "missing_term:Jo": 1,
+            "missing_term:Ren": 1,
+            "missing_term:button": 1,
+            "missing_term:pencil/pencils": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "editing": {
+          "clean": 11,
+          "clean_rate": 0.7857142857142857,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:16/sixteen": 1,
+            "missing_term:37": 1,
+            "missing_term:record": 1,
+            "missing_term:stream/streaming/livestream/livestreaming": 1,
+            "missing_term:third/3rd": 1
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        },
+        "writing": {
+          "clean": 9,
+          "clean_rate": 0.6428571428571429,
+          "expected": 14,
+          "failed": 0,
+          "finish_counts": {
+            "stop": 14
+          },
+          "flags": {},
+          "issues": {
+            "missing_term:apprentices": 1,
+            "missing_term:call": 1,
+            "missing_term:commuters/commuter": 1,
+            "missing_term:sunset": 1,
+            "word_range": 3
+          },
+          "parse_counts": {
+            "ok": 14
+          },
+          "received": 14,
+          "usable": 14
+        }
+      }
+    },
+    "conversation": {
+      "clean": 27,
+      "clean_rate": 0.6428571428571429,
+      "expected": 42,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 42
+      },
+      "flags": {},
+      "issues": {
+        "forbidden_term:brass": 1,
+        "forbidden_term:cup": 1,
+        "missing_term:40": 2,
+        "missing_term:44": 3,
+        "missing_term:48": 3,
+        "missing_term:50": 3,
+        "missing_term:Jo": 3,
+        "missing_term:Ren": 2,
+        "missing_term:button": 1,
+        "missing_term:envelope/envelopes": 1,
+        "missing_term:flat/flats/puncture/punctures": 1,
+        "missing_term:pencil/pencils": 2,
+        "missing_term:plastic": 1,
+        "missing_term:wood/wooden": 1
+      },
+      "parse_counts": {
+        "ok": 42
+      },
+      "received": 42,
+      "usable": 42
+    },
+    "editing": {
+      "clean": 34,
+      "clean_rate": 0.8095238095238095,
+      "expected": 42,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 42
+      },
+      "flags": {},
+      "issues": {
+        "missing_term:16/sixteen": 3,
+        "missing_term:37": 3,
+        "missing_term:record": 1,
+        "missing_term:stream/streaming/livestream/livestreaming": 1,
+        "missing_term:third/3rd": 1,
+        "missing_term:yesterday": 1
+      },
+      "parse_counts": {
+        "ok": 42
+      },
+      "received": 42,
+      "usable": 42
+    },
+    "writing": {
+      "clean": 27,
+      "clean_rate": 0.6428571428571429,
+      "expected": 42,
+      "failed": 0,
+      "finish_counts": {
+        "stop": 42
+      },
+      "flags": {},
+      "issues": {
+        "missing_term:apprentices": 3,
+        "missing_term:beach": 1,
+        "missing_term:call": 2,
+        "missing_term:commuters/commuter": 1,
+        "missing_term:cymbal": 1,
+        "missing_term:envelope": 1,
+        "missing_term:fine/fines": 1,
+        "missing_term:sunset": 1,
+        "word_range": 8
+      },
+      "parse_counts": {
+        "ok": 42
+      },
+      "received": 42,
+      "usable": 42
+    }
+  }
+}

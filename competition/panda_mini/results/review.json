@@ -1,0 +1,913 @@
+{
+  "opponents": {
+    "base": {
+      "all": {
+        "complete_ids": 42,
+        "fidelity": {
+          "prompts": {
+            "losses": 26,
+            "neither": 1,
+            "ties": 6,
+            "wins": 9
+          },
+          "seeds": {
+            "losses": 58,
+            "neither": 14,
+            "ties": 26,
+            "wins": 28
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 23,
+            "neither": 1,
+            "ties": 7,
+            "wins": 11
+          },
+          "seeds": {
+            "losses": 60,
+            "neither": 13,
+            "ties": 10,
+            "wins": 43
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 15,
+              "neither": 7,
+              "ties": 9,
+              "wins": 11
+            },
+            "overall": {
+              "losses": 15,
+              "neither": 7,
+              "ties": 5,
+              "wins": 15
+            },
+            "prose": {
+              "losses": 10,
+              "neither": 1,
+              "ties": 6,
+              "wins": 25
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 20,
+              "neither": 3,
+              "ties": 9,
+              "wins": 10
+            },
+            "overall": {
+              "losses": 22,
+              "neither": 3,
+              "ties": 4,
+              "wins": 13
+            },
+            "prose": {
+              "losses": 15,
+              "neither": 0,
+              "ties": 7,
+              "wins": 20
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 23,
+              "neither": 4,
+              "ties": 8,
+              "wins": 7
+            },
+            "overall": {
+              "losses": 23,
+              "neither": 3,
+              "ties": 1,
+              "wins": 15
+            },
+            "prose": {
+              "losses": 16,
+              "neither": 1,
+              "ties": 2,
+              "wins": 23
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 15,
+            "neither": 0,
+            "ties": 4,
+            "wins": 23
+          },
+          "seeds": {
+            "losses": 41,
+            "neither": 2,
+            "ties": 15,
+            "wins": 68
+          }
+        },
+        "unpaired": 0
+      },
+      "conversation": {
+        "complete_ids": 14,
+        "fidelity": {
+          "prompts": {
+            "losses": 6,
+            "neither": 1,
+            "ties": 2,
+            "wins": 5
+          },
+          "seeds": {
+            "losses": 14,
+            "neither": 11,
+            "ties": 5,
+            "wins": 12
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 5,
+            "neither": 1,
+            "ties": 3,
+            "wins": 5
+          },
+          "seeds": {
+            "losses": 14,
+            "neither": 11,
+            "ties": 3,
+            "wins": 14
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 2,
+              "neither": 6,
+              "ties": 2,
+              "wins": 4
+            },
+            "overall": {
+              "losses": 2,
+              "neither": 6,
+              "ties": 2,
+              "wins": 4
+            },
+            "prose": {
+              "losses": 1,
+              "neither": 1,
+              "ties": 2,
+              "wins": 10
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 6,
+              "neither": 2,
+              "ties": 0,
+              "wins": 6
+            },
+            "overall": {
+              "losses": 6,
+              "neither": 2,
+              "ties": 0,
+              "wins": 6
+            },
+            "prose": {
+              "losses": 5,
+              "neither": 0,
+              "ties": 2,
+              "wins": 7
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 6,
+              "neither": 3,
+              "ties": 3,
+              "wins": 2
+            },
+            "overall": {
+              "losses": 6,
+              "neither": 3,
+              "ties": 1,
+              "wins": 4
+            },
+            "prose": {
+              "losses": 4,
+              "neither": 1,
+              "ties": 1,
+              "wins": 8
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 2,
+            "neither": 0,
+            "ties": 3,
+            "wins": 9
+          },
+          "seeds": {
+            "losses": 10,
+            "neither": 2,
+            "ties": 5,
+            "wins": 25
+          }
+        },
+        "unpaired": 0
+      },
+      "editing": {
+        "complete_ids": 14,
+        "fidelity": {
+          "prompts": {
+            "losses": 8,
+            "neither": 0,
+            "ties": 3,
+            "wins": 3
+          },
+          "seeds": {
+            "losses": 17,
+            "neither": 0,
+            "ties": 17,
+            "wins": 8
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 7,
+            "neither": 0,
+            "ties": 3,
+            "wins": 4
+          },
+          "seeds": {
+            "losses": 19,
+            "neither": 0,
+            "ties": 7,
+            "wins": 16
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 4,
+              "neither": 0,
+              "ties": 5,
+              "wins": 5
+            },
+            "overall": {
+              "losses": 4,
+              "neither": 0,
+              "ties": 3,
+              "wins": 7
+            },
+            "prose": {
+              "losses": 3,
+              "neither": 0,
+              "ties": 4,
+              "wins": 7
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 5,
+              "neither": 0,
+              "ties": 8,
+              "wins": 1
+            },
+            "overall": {
+              "losses": 7,
+              "neither": 0,
+              "ties": 4,
+              "wins": 3
+            },
+            "prose": {
+              "losses": 4,
+              "neither": 0,
+              "ties": 5,
+              "wins": 5
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 8,
+              "neither": 0,
+              "ties": 4,
+              "wins": 2
+            },
+            "overall": {
+              "losses": 8,
+              "neither": 0,
+              "ties": 0,
+              "wins": 6
+            },
+            "prose": {
+              "losses": 6,
+              "neither": 0,
+              "ties": 1,
+              "wins": 7
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 6,
+            "neither": 0,
+            "ties": 1,
+            "wins": 7
+          },
+          "seeds": {
+            "losses": 13,
+            "neither": 0,
+            "ties": 10,
+            "wins": 19
+          }
+        },
+        "unpaired": 0
+      },
+      "writing": {
+        "complete_ids": 14,
+        "fidelity": {
+          "prompts": {
+            "losses": 12,
+            "neither": 0,
+            "ties": 1,
+            "wins": 1
+          },
+          "seeds": {
+            "losses": 27,
+            "neither": 3,
+            "ties": 4,
+            "wins": 8
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 11,
+            "neither": 0,
+            "ties": 1,
+            "wins": 2
+          },
+          "seeds": {
+            "losses": 27,
+            "neither": 2,
+            "ties": 0,
+            "wins": 13
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 9,
+              "neither": 1,
+              "ties": 2,
+              "wins": 2
+            },
+            "overall": {
+              "losses": 9,
+              "neither": 1,
+              "ties": 0,
+              "wins": 4
+            },
+            "prose": {
+              "losses": 6,
+              "neither": 0,
+              "ties": 0,
+              "wins": 8
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 9,
+              "neither": 1,
+              "ties": 1,
+              "wins": 3
+            },
+            "overall": {
+              "losses": 9,
+              "neither": 1,
+              "ties": 0,
+              "wins": 4
+            },
+            "prose": {
+              "losses": 6,
+              "neither": 0,
+              "ties": 0,
+              "wins": 8
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 9,
+              "neither": 1,
+              "ties": 1,
+              "wins": 3
+            },
+            "overall": {
+              "losses": 9,
+              "neither": 0,
+              "ties": 0,
+              "wins": 5
+            },
+            "prose": {
+              "losses": 6,
+              "neither": 0,
+              "ties": 0,
+              "wins": 8
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 7,
+            "neither": 0,
+            "ties": 0,
+            "wins": 7
+          },
+          "seeds": {
+            "losses": 18,
+            "neither": 0,
+            "ties": 0,
+            "wins": 24
+          }
+        },
+        "unpaired": 0
+      }
+    },
+    "parent": {
+      "all": {
+        "complete_ids": 42,
+        "fidelity": {
+          "prompts": {
+            "losses": 0,
+            "neither": 2,
+            "ties": 2,
+            "wins": 38
+          },
+          "seeds": {
+            "losses": 5,
+            "neither": 32,
+            "ties": 4,
+            "wins": 85
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 0,
+            "neither": 2,
+            "ties": 1,
+            "wins": 39
+          },
+          "seeds": {
+            "losses": 5,
+            "neither": 27,
+            "ties": 2,
+            "wins": 92
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 1,
+              "neither": 14,
+              "ties": 2,
+              "wins": 25
+            },
+            "overall": {
+              "losses": 1,
+              "neither": 12,
+              "ties": 1,
+              "wins": 28
+            },
+            "prose": {
+              "losses": 2,
+              "neither": 2,
+              "ties": 3,
+              "wins": 35
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 2,
+              "neither": 9,
+              "ties": 2,
+              "wins": 29
+            },
+            "overall": {
+              "losses": 2,
+              "neither": 9,
+              "ties": 1,
+              "wins": 30
+            },
+            "prose": {
+              "losses": 2,
+              "neither": 0,
+              "ties": 1,
+              "wins": 39
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 2,
+              "neither": 9,
+              "ties": 0,
+              "wins": 31
+            },
+            "overall": {
+              "losses": 2,
+              "neither": 6,
+              "ties": 0,
+              "wins": 34
+            },
+            "prose": {
+              "losses": 3,
+              "neither": 0,
+              "ties": 1,
+              "wins": 38
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 2,
+            "neither": 0,
+            "ties": 1,
+            "wins": 39
+          },
+          "seeds": {
+            "losses": 7,
+            "neither": 2,
+            "ties": 5,
+            "wins": 112
+          }
+        },
+        "unpaired": 0
+      },
+      "conversation": {
+        "complete_ids": 14,
+        "fidelity": {
+          "prompts": {
+            "losses": 0,
+            "neither": 2,
+            "ties": 2,
+            "wins": 10
+          },
+          "seeds": {
+            "losses": 3,
+            "neither": 18,
+            "ties": 3,
+            "wins": 18
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 0,
+            "neither": 2,
+            "ties": 1,
+            "wins": 11
+          },
+          "seeds": {
+            "losses": 3,
+            "neither": 18,
+            "ties": 1,
+            "wins": 20
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 0,
+              "neither": 8,
+              "ties": 2,
+              "wins": 4
+            },
+            "overall": {
+              "losses": 0,
+              "neither": 8,
+              "ties": 1,
+              "wins": 5
+            },
+            "prose": {
+              "losses": 2,
+              "neither": 1,
+              "ties": 2,
+              "wins": 9
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 2,
+              "neither": 6,
+              "ties": 1,
+              "wins": 5
+            },
+            "overall": {
+              "losses": 2,
+              "neither": 6,
+              "ties": 0,
+              "wins": 6
+            },
+            "prose": {
+              "losses": 2,
+              "neither": 0,
+              "ties": 0,
+              "wins": 12
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 1,
+              "neither": 4,
+              "ties": 0,
+              "wins": 9
+            },
+            "overall": {
+              "losses": 1,
+              "neither": 4,
+              "ties": 0,
+              "wins": 9
+            },
+            "prose": {
+              "losses": 2,
+              "neither": 0,
+              "ties": 1,
+              "wins": 11
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 2,
+            "neither": 0,
+            "ties": 1,
+            "wins": 11
+          },
+          "seeds": {
+            "losses": 6,
+            "neither": 1,
+            "ties": 3,
+            "wins": 32
+          }
+        },
+        "unpaired": 0
+      },
+      "editing": {
+        "complete_ids": 14,
+        "fidelity": {
+          "prompts": {
+            "losses": 0,
+            "neither": 0,
+            "ties": 0,
+            "wins": 14
+          },
+          "seeds": {
+            "losses": 1,
+            "neither": 3,
+            "ties": 1,
+            "wins": 37
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 0,
+            "neither": 0,
+            "ties": 0,
+            "wins": 14
+          },
+          "seeds": {
+            "losses": 1,
+            "neither": 3,
+            "ties": 1,
+            "wins": 37
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 1,
+              "neither": 0,
+              "ties": 0,
+              "wins": 13
+            },
+            "overall": {
+              "losses": 1,
+              "neither": 0,
+              "ties": 0,
+              "wins": 13
+            },
+            "prose": {
+              "losses": 0,
+              "neither": 0,
+              "ties": 1,
+              "wins": 13
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 0,
+              "neither": 1,
+              "ties": 1,
+              "wins": 12
+            },
+            "overall": {
+              "losses": 0,
+              "neither": 1,
+              "ties": 1,
+              "wins": 12
+            },
+            "prose": {
+              "losses": 0,
+              "neither": 0,
+              "ties": 1,
+              "wins": 13
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 0,
+              "neither": 2,
+              "ties": 0,
+              "wins": 12
+            },
+            "overall": {
+              "losses": 0,
+              "neither": 2,
+              "ties": 0,
+              "wins": 12
+            },
+            "prose": {
+              "losses": 1,
+              "neither": 0,
+              "ties": 0,
+              "wins": 13
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 0,
+            "neither": 0,
+            "ties": 0,
+            "wins": 14
+          },
+          "seeds": {
+            "losses": 1,
+            "neither": 0,
+            "ties": 2,
+            "wins": 39
+          }
+        },
+        "unpaired": 0
+      },
+      "writing": {
+        "complete_ids": 14,
+        "fidelity": {
+          "prompts": {
+            "losses": 0,
+            "neither": 0,
+            "ties": 0,
+            "wins": 14
+          },
+          "seeds": {
+            "losses": 1,
+            "neither": 11,
+            "ties": 0,
+            "wins": 30
+          }
+        },
+        "incomplete_ids": [],
+        "overall": {
+          "prompts": {
+            "losses": 0,
+            "neither": 0,
+            "ties": 0,
+            "wins": 14
+          },
+          "seeds": {
+            "losses": 1,
+            "neither": 6,
+            "ties": 0,
+            "wins": 35
+          }
+        },
+        "per_seed": {
+          "42": {
+            "fidelity": {
+              "losses": 0,
+              "neither": 6,
+              "ties": 0,
+              "wins": 8
+            },
+            "overall": {
+              "losses": 0,
+              "neither": 4,
+              "ties": 0,
+              "wins": 10
+            },
+            "prose": {
+              "losses": 0,
+              "neither": 1,
+              "ties": 0,
+              "wins": 13
+            },
+            "unpaired": 0
+          },
+          "43": {
+            "fidelity": {
+              "losses": 0,
+              "neither": 2,
+              "ties": 0,
+              "wins": 12
+            },
+            "overall": {
+              "losses": 0,
+              "neither": 2,
+              "ties": 0,
+              "wins": 12
+            },
+            "prose": {
+              "losses": 0,
+              "neither": 0,
+              "ties": 0,
+              "wins": 14
+            },
+            "unpaired": 0
+          },
+          "44": {
+            "fidelity": {
+              "losses": 1,
+              "neither": 3,
+              "ties": 0,
+              "wins": 10
+            },
+            "overall": {
+              "losses": 1,
+              "neither": 0,
+              "ties": 0,
+              "wins": 13
+            },
+            "prose": {
+              "losses": 0,
+              "neither": 0,
+              "ties": 0,
+              "wins": 14
+            },
+            "unpaired": 0
+          }
+        },
+        "prose": {
+          "prompts": {
+            "losses": 0,
+            "neither": 0,
+            "ties": 0,
+            "wins": 14
+          },
+          "seeds": {
+            "losses": 0,
+            "neither": 1,
+            "ties": 0,
+            "wins": 41
+          }
+        },
+        "unpaired": 0
+      }
+    }
+  },
+  "reviews": {
+    "candidate": 252,
+    "ignored_non_candidate": 0
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}
