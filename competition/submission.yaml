@@ -138,7 +138,7 @@ finetune:
       --benchmark-sha256 48256861a1387f58b25ee8e13c54249c946f0643704db5564aa61cb682182557 \
       --inputs-sha256 d76ddf522da67e331ab75af7b967ab193c85d0da563ce8ef492f2022075d6feb
   eval_data: "https://huggingface.co/datasets/aicodeking2/panda-1-mini-halo-data"  # benchmark.jsonl, test items only
-  post: ""
+  post: "https://x.com/aicodeking/status/2132420056264900755"
 
 partner:
   used: >-
